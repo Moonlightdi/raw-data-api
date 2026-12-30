@@ -98,7 +98,7 @@ celery --broker=redis://localhost:6379// flower
 
 ### Navigate to the docs to view Raw Data API endpoints
 
-After sucessfully starting the server, visit [http://127.0.0.1:8000/v1/docs](http://127.0.0.1:8000/v1/docs) on your browser to view the API docs.
+After successfully starting the server, visit [http://127.0.0.1:8000/v1/docs](http://127.0.0.1:8000/v1/docs) on your browser to view the API docs.
 
 ```
 http://127.0.0.1:8000/v1/docs
@@ -114,7 +114,7 @@ http://127.0.0.1:5000/
 
 ### DEBUG
 
-If you are running in to worker crash on mac , You can use  the OBJC_DISABLE_INITIALIZE_FORK_SAFETY environment variable to disable the Objective-C runtime's fork safety checks. However use this with caution and may result to other errrors 
+If you are running in to worker crash on mac , You can use  the OBJC_DISABLE_INITIALIZE_FORK_SAFETY environment variable to disable the Objective-C runtime's fork safety checks. However use this with caution and may result to other errors 
 ```
 export OBJC_DISABLE_INITIALIZE_FORK_SAFETY=YES
 ```
