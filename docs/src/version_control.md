@@ -19,7 +19,7 @@ Example `fix: fixed the bug in issue #123`
 
 `pip install commitizen`
 
-### Commiting Code
+### Committing Code
 
 - Instead of `git commit` use `cz commit` and follow the prompts.
 - You can select the type of commit, plus additional metadata.
