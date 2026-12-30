@@ -114,7 +114,7 @@ celery --broker=redis://redis:6379// --app API.api_worker flower --port=5000
 
 ### Navigate to the docs to view Raw Data API endpoints
 
-After sucessfully starting the server, visit [http://127.0.0.1:8000/v1/docs](http://127.0.0.1:8000/v1/docs) on your browser to view the API docs.
+After successfully starting the server, visit [http://127.0.0.1:8000/v1/docs](http://127.0.0.1:8000/v1/docs) on your browser to view the API docs.
 
 ```
 http://127.0.0.1:8000/v1/docs
@@ -128,7 +128,7 @@ http://127.0.0.1:5000/
 
 ## Basic Usage
 
-- Confirm that Authetication works
+- Confirm that Authentication works
 
   1. Hit the `/auth/login/` endpoint
   2. Hit the `url` returned on the response
